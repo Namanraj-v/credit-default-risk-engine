@@ -1,0 +1,26 @@
+{
+  "lightgbm": {
+    "roc_auc": 0.7629,
+    "pr_auc": 0.2458,
+    "gini": 0.5258,
+    "ks_statistic": 0.3928
+  },
+  "catboost": {
+    "roc_auc": 0.7624,
+    "pr_auc": 0.2453,
+    "gini": 0.5248,
+    "ks_statistic": 0.39
+  },
+  "loannet": {
+    "roc_auc": 0.7497,
+    "pr_auc": 0.2303,
+    "gini": 0.4994,
+    "ks_statistic": 0.3723
+  },
+  "ensemble": {
+    "roc_auc": 0.7641,
+    "pr_auc": 0.2474,
+    "gini": 0.5282,
+    "ks_statistic": 0.3933
+  }
+}

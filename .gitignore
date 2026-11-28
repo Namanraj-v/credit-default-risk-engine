@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+.env
+.DS_Store
+artifacts/oof_*.npy
+artifacts/y_true.npy
+catboost_info/

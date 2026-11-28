@@ -1,0 +1,21 @@
+AMT_INCOME_TOTAL,AMT_CREDIT,AMT_ANNUITY,AMT_GOODS_PRICE,EXT_SOURCE_1,EXT_SOURCE_2,EXT_SOURCE_3,DAYS_BIRTH,DAYS_EMPLOYED,DAYS_ID_PUBLISH,CNT_CHILDREN,CNT_FAM_MEMBERS,NAME_CONTRACT_TYPE,CODE_GENDER,FLAG_OWN_CAR,FLAG_OWN_REALTY,NAME_INCOME_TYPE,NAME_EDUCATION_TYPE,NAME_FAMILY_STATUS,NAME_HOUSING_TYPE
+270000.0,1293502.5,35698.5,1129500.0,0.3112673113812225,0.6222457752555098,,-16765,-1188,-291,0,2.0,Cash loans,F,N,N,State servant,Higher education,Married,House / apartment
+67500.0,135000.0,6750.0,135000.0,,0.5559120833904428,0.7295666907060153,-19046,-225,-2531,0,1.0,Revolving loans,M,Y,Y,Working,Secondary / secondary special,Single / not married,House / apartment
+135000.0,312682.5,29686.5,297000.0,,0.6504416904014653,,-19005,-3039,-2437,0,2.0,Cash loans,F,N,Y,Working,Secondary / secondary special,Civil marriage,House / apartment
+121500.0,513000.0,21865.5,513000.0,,0.3227382869704046,,-19932,-3038,-3458,0,1.0,Cash loans,M,N,Y,Working,Secondary / secondary special,Single / not married,House / apartment
+99000.0,490495.5,27517.5,454500.0,,0.3542247319929012,0.6212263380626669,-16941,-1588,-477,0,2.0,Cash loans,M,N,Y,State servant,Secondary / secondary special,Married,House / apartment
+171000.0,1560726.0,41301.0,1395000.0,0.7747614130547695,0.7239998516953141,0.4920600938649263,-13778,-3130,-619,1,3.0,Cash loans,F,Y,Y,Commercial associate,Higher education,Married,House / apartment
+360000.0,1530000.0,42075.0,1530000.0,,0.7142792864482229,0.5406544504453575,-18850,-449,-2379,0,2.0,Cash loans,M,Y,Y,State servant,Higher education,Married,House / apartment
+112500.0,1019610.0,33826.5,913500.0,0.5873340468730377,0.2057472880073281,0.7517237147741489,-20099,365243,-3514,0,2.0,Cash loans,F,N,Y,Pensioner,Secondary / secondary special,Married,House / apartment
+135000.0,405000.0,20250.0,405000.0,,0.7466436294590924,,-14469,-2019,-3992,0,1.0,Revolving loans,M,N,Y,Working,Secondary / secondary special,Single / not married,House / apartment
+112500.0,652500.0,21177.0,652500.0,0.3197601716755032,0.6518623334244781,0.363945238612397,-10197,-679,-738,1,3.0,Cash loans,F,N,Y,Working,Higher education,Married,House / apartment
+202500.0,406597.5,24700.5,351000.0,0.0830369673913225,0.2629485927471776,0.1393757800997895,-9461,-637,-2120,0,1.0,Cash loans,M,N,Y,Working,Secondary / secondary special,Single / not married,House / apartment
+112500.0,979992.0,27076.5,702000.0,,0.5484771599678789,0.190705947811054,-18724,-2628,-1827,0,1.0,Cash loans,F,N,Y,Working,Secondary / secondary special,Widow,House / apartment
+202500.0,1193580.0,35028.0,855000.0,,0.306840586048305,0.3201633668633456,-17482,-1262,-1029,0,2.0,Cash loans,M,N,Y,Commercial associate,Secondary / secondary special,Married,House / apartment
+135000.0,288873.0,16258.5,238500.0,0.4682080567974757,0.6742032101473874,0.3996756156233169,-13384,-3597,-4409,0,2.0,Cash loans,F,N,N,Working,Secondary / secondary special,Civil marriage,House / apartment
+81000.0,252000.0,14593.5,252000.0,,0.0239523667712844,0.7209441499436497,-24794,365243,-4199,0,2.0,Cash loans,F,N,Y,Pensioner,Secondary / secondary special,Married,House / apartment
+315000.0,953460.0,64107.0,900000.0,,0.4323402118056743,0.0774985464900651,-10199,-2015,-1038,0,1.0,Cash loans,M,Y,Y,Commercial associate,Incomplete higher,Single / not married,With parents
+157500.0,723996.0,30802.5,585000.0,,0.2820694905045227,0.1206410299309233,-10526,-267,-3190,1,2.0,Cash loans,F,N,Y,Commercial associate,Incomplete higher,Separated,House / apartment
+292500.0,675000.0,36747.0,675000.0,0.3203218651732389,0.6319612327366237,0.2896112383820055,-16667,-200,-114,0,2.0,Cash loans,M,N,Y,Working,Higher education,Married,House / apartment
+157500.0,245619.0,12667.5,166500.0,,0.182171374180396,0.4436153084085652,-17538,-7676,-1082,0,1.0,Cash loans,F,N,Y,Working,Secondary / secondary special,Single / not married,House / apartment
+111915.0,225000.0,21037.5,225000.0,,0.0862529149111319,0.5136937663039473,-7989,-150,-646,0,1.0,Cash loans,F,N,N,Commercial associate,Secondary / secondary special,Single / not married,With parents

@@ -1,0 +1,7 @@
+{
+  "weights": {
+    "lightgbm": 0.55,
+    "catboost": 0.45,
+    "loannet": 0.0
+  }
+}
